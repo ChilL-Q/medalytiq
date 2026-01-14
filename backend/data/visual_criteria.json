@@ -1,0 +1,42 @@
+[
+    {
+        "title": "Diagnosis of Pleural Effusion (Hydrothorax) on Chest X-ray",
+        "content": "Visual Criteria:\n1. Blunting of the costophrenic angle (Meniscus sign) - usually the first sign.\n2. Homogeneous opacity in the lower lung field.\n3. Concave upper border of the opacity (Ellis-Damoiseau line).\n4. Mediastinal shift to the opposite side (in massive effusion).\n5. No air bronchograms (differentiates from pneumonia).\n\nDifferential Diagnosis:\n- Pneumonia (Air bronchograms present)\n- Atelectasis (Mediastinal shift towards the opacity)\n- Empyema (Convex border, loculation)"
+    },
+    {
+        "title": "Diagnosis of Pneumonia on Chest X-ray",
+        "content": "Visual Criteria:\n1. Air bronchograms (air-filled bronchi visible against opaque alveoli).\n2. Consolidation (patchy or lobar opacity).\n3. 'Silhoutte sign' - loss of the border of the heart or diaphragm.\n4. Usually no volume loss or mediastinal shift.\n\nDifferential Diagnosis:\n- Pleural Effusion (No air bronchograms, meniscus sign)\n- Pulmonary Edema (Bilateral, Bat-wing appearance)\n- Tumor/Mass (Spherical opacity)"
+    },
+    {
+        "title": "Diagnosis of Pneumothorax on Chest X-ray",
+        "content": "Visual Criteria:\n1. Visible visceral pleural edge (thin white line).\n2. Absence of lung markings (vessels) distal to the pleural line.\n3. Deep sulcus sign (in supine patients).\n4. Increased lucency (darkness) in the affected area.\n5. Tracheal deviation to the opposite side (Trendion) - sign of Tension Pneumothorax.\n\nDifferential Diagnosis:\n- Skin fold (continues beyond lung field)\n- Bullous emphysema"
+    },
+    {
+        "title": "Diagnosis of Pulmonary Edema on Chest X-ray",
+        "content": "Visual Criteria:\n1. Kerley B lines (short horizontal lines at the periphery).\n2. Peribronchial cuffing (thickening of bronchial walls).\n3. Cephalization of vessels (upper lobe vessels larger than lower).\n4. Bat-wing appearance (bilateral central opacities).\n5. Enlarged cardiac silhouette (Cardiomegaly).\n\nDifferential Diagnosis:\n- ARDS (Non-cardiogenic edema, no cardiomegaly)\n- Pneumonia"
+    },
+    {
+        "title": "Diagnosis of Tuberculosis (TB) on Chest X-ray",
+        "content": "Visual Criteria:\n1. Cavitation (thick-walled cystic spaces), especially in upper lobes.\n2. Apical consolidation or fibrosis.\n3. Hilar lymphadenopathy.\n4. Miliary pattern (tiny 1-2mm nodules throughout lungs - Miliary TB).\n5. Ghon focus (calcified granuloma).\n\nDifferential Diagnosis:\n- Fungal infection\n- Lung abscess\n- Sarcoidosis"
+    },
+    {
+        "title": "Diagnosis of Bowel Obstruction on Abdominal X-ray",
+        "content": "Visual Criteria:\n1. Dilated bowel loops (>3cm small bowel, >6cm colon, >9cm cecum - 3/6/9 rule).\n2. Air-fluid levels (step-ladder pattern) on erect film.\n3. 'String of pearls' sign (bubbles of air).\n4. Absence of gas in the rectum (Complete obstruction).\n\nDifferential Diagnosis:\n- Ileus (Gas in rectum, generalized dilation)\n- Volvulus (Coffee bean sign)"
+    },
+    {
+        "title": "Diagnosis of Fracture on X-ray",
+        "content": "Visual Criteria:\n1. Disruption of cortical bone continuity.\n2. Step-off in the bony margin.\n3. Lucent line traversing the bone.\n4. Angulation or displacement of bone fragments.\n5. Soft tissue swelling adjacent to the bone.\n\nDifferential Diagnosis:\n- Nutrient canal (Smooth, sclerotic margins)\n- Growth plate (Physis - in children)"
+    },
+    {
+        "title": "Diagnosis of Intracranial Hemorrhage on CT Brain",
+        "content": "Visual Criteria (Acute):\n1. Hyperdense (bright white) area.\n2. Shape varies:\n   - Epidural: Biconvex (Lens-shaped), does not cross sutures.\n   - Subdural: Crescent-shaped, crosses sutures.\n   - Subarachnoid: Blood in sulci and cisterns (Star pattern).\n   - Intraparenchymal: Within brain tissue, surrounding edema.\n3. Mass effect (midline shift, ventricular compression).\n\nDifferential Diagnosis:\n- Calcification (Hyperdense but persistent)\n- Contrast enhancement (Vessels)"
+    },
+    {
+        "title": "Diagnosis of Ischemic Stroke on CT Brain",
+        "content": "Visual Criteria:\n1. Early signs (first 6 hours): Dense MCA sign (hyperdense artery).\n2. Loss of grey-white matter differentiation (Insular ribbon sign).\n3. Hypodensity (dark area) in a vascular territory (appears later, >12-24h).\n4. Sulcal effacement (swelling).\n\nDifferential Diagnosis:\n- Hemorrhagic stroke (Hyperdense)\n- Tumor (Mass effect, edema)"
+    },
+    {
+        "title": "Diagnosis of Appendicitis on Abdominal CT",
+        "content": "Visual Criteria:\n1. Dilated appendix (>6mm diameter).\n2. Wall thickening (>2mm) and enhancement (hyperemia).\n3. Periappendiceal fat stranding (dirty fat).\n4. Appendicolith (calcified stone) may be seen.\n5. Free fluid in RIF.\n\nDifferential Diagnosis:\n- Mesenteric adenitis\n- Diverticulitis"
+    }
+]

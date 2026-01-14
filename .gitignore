@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+.env
+*.log
+
+# Backend Data (Keep knowledge_base.json, ignore raw downloads if any)
+# backend/data/raw/ 
+
+# Uploads
+uploads/
+backend/app/uploads/
+
+# Node
+node_modules/
+dist/
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+
+# Temporary
+mock_*.html
+*.png
